@@ -6,8 +6,7 @@
         {
             Console.WriteLine("Hello, World!");
         }
-
-        public static int Much(int[] a)
+                public static int Much(int[] a)
         {
             int max = -1;
             int count = 0;
